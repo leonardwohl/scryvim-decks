@@ -12,47 +12,6 @@
 </tr>
 </table>
 
-### land · 39
-
-<sub>t:land</sub>
-
-<table>
-<tr>
-<td align="center" valign="top"><a href="https://scryfall.com/card/drc/20/accursed-duneyard"><img src="https://cards.scryfall.io/normal/front/b/d/bd9e6ba8-1c5e-4416-8bff-90db3b3b1f41.jpg" width="140" alt="Accursed Duneyard"></a><br><b>1</b> Accursed Duneyard</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/uma/236/ancient-tomb"><img src="https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg" width="140" alt="Ancient Tomb"></a><br><b>1</b> Ancient Tomb</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/trk/278/blood-crypt"><img src="https://cards.scryfall.io/normal/front/1/b/1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316.jpg" width="140" alt="Blood Crypt"></a><br><b>1</b> Blood Crypt</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mh3/216/bloodstained-mire"><img src="https://cards.scryfall.io/normal/front/5/7/579743fe-f71e-4cb2-8629-d6b02ed1591d.jpg" width="140" alt="Bloodstained Mire"></a><br><b>1</b> Bloodstained Mire</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mh2/301/cabal-coffers"><img src="https://cards.scryfall.io/normal/front/e/1/e1efb0d3-2c72-46ff-bdc1-1069967365a0.jpg" width="140" alt="Cabal Coffers"></a><br><b>1</b> Cabal Coffers</td>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="https://scryfall.com/card/trc/521/command-tower"><img src="https://cards.scryfall.io/normal/front/a/7/a73297d2-580c-4174-a427-265f6916d09f.jpg" width="140" alt="Command Tower"></a><br><b>1</b> Command Tower</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/znr/111/malakir-rebirth-malakir-mire"><img src="https://cards.scryfall.io/normal/front/6/0/609d3ecf-f88d-4268-a8d3-4bf2bcf5df60.jpg" width="140" alt="Malakir Rebirth // Malakir Mire"></a><br><b>1</b> Malakir Rebirth // Malakir Mire</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mh2/248/marsh-flats"><img src="https://cards.scryfall.io/normal/front/9/d/9db3ba6d-eb7f-4f5b-9a3b-c6239c3baa42.jpg" width="140" alt="Marsh Flats"></a><br><b>1</b> Marsh Flats</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/ths/223/nykthos-shrine-to-nyx"><img src="https://cards.scryfall.io/normal/front/8/3/834b27a0-dfd7-4f96-8cde-cacac4b24acc.jpg" width="140" alt="Nykthos, Shrine to Nyx"></a><br><b>1</b> Nykthos, Shrine to Nyx</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mh3/303/phyrexian-tower"><img src="https://cards.scryfall.io/normal/front/0/b/0b47f6d2-9f65-47a4-bfc4-15619befe53d.jpg" width="140" alt="Phyrexian Tower"></a><br><b>1</b> Phyrexian Tower</td>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mh3/224/polluted-delta"><img src="https://cards.scryfall.io/normal/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg" width="140" alt="Polluted Delta"></a><br><b>1</b> Polluted Delta</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mkm/266/raucous-theater"><img src="https://cards.scryfall.io/normal/front/b/5/b598c93e-dae1-4d71-a9e4-917abf76d2d0.jpg" width="140" alt="Raucous Theater"></a><br><b>1</b> Raucous Theater</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mh2/254/scalding-tarn"><img src="https://cards.scryfall.io/normal/front/7/1/71e491c5-8c07-449b-b2f1-ffa052e6d311.jpg" width="140" alt="Scalding Tarn"></a><br><b>1</b> Scalding Tarn</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/trk/298/steam-vents"><img src="https://cards.scryfall.io/normal/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg" width="140" alt="Steam Vents"></a><br><b>1</b> Steam Vents</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mdd/296/swamp"><img src="https://cards.scryfall.io/normal/front/b/2/b233b117-9369-45c1-80c5-cc857386b6be.jpg" width="140" alt="Swamp"></a><br><b>16</b> Swamp</td>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mkm/269/thundering-falls"><img src="https://cards.scryfall.io/normal/front/1/7/17260fff-b239-4af4-9306-3236ae3fa5a5.jpg" width="140" alt="Thundering Falls"></a><br><b>1</b> Thundering Falls</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/frc/16/turbulent-crater"><img src="https://cards.scryfall.io/normal/front/0/c/0cb04417-063e-45f7-86d3-7648111d04d7.jpg" width="140" alt="Turbulent Crater"></a><br><b>1</b> Turbulent Crater</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/frc/18/turbulent-wetlands"><img src="https://cards.scryfall.io/normal/front/8/d/8d86f7f8-492d-4e19-8b61-39084c6299ac.jpg" width="140" alt="Turbulent Wetlands"></a><br><b>1</b> Turbulent Wetlands</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mkm/270/undercity-sewers"><img src="https://cards.scryfall.io/normal/front/2/b/2b5801fb-2026-4f25-98bc-ebb2f99684b9.jpg" width="140" alt="Undercity Sewers"></a><br><b>1</b> Undercity Sewers</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/tsr/287/urborg-tomb-of-yawgmoth"><img src="https://cards.scryfall.io/normal/front/9/e/9e1a9e38-6ffc-490f-b0be-23ba4e8204c6.jpg" width="140" alt="Urborg, Tomb of Yawgmoth"></a><br><b>1</b> Urborg, Tomb of Yawgmoth</td>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mh2/260/verdant-catacombs"><img src="https://cards.scryfall.io/normal/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg" width="140" alt="Verdant Catacombs"></a><br><b>1</b> Verdant Catacombs</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/trk/306/watery-grave"><img src="https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg" width="140" alt="Watery Grave"></a><br><b>1</b> Watery Grave</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/snc/260/xanders-lounge"><img src="https://cards.scryfall.io/normal/front/5/4/54f449ff-4025-465e-9ec5-a5cf42c4c9d3.jpg" width="140" alt="Xander's Lounge"></a><br><b>1</b> Xander's Lounge</td>
-<td align="center" valign="top"><a href="https://scryfall.com/card/mh3/243/boggart-trawler-boggart-bog"><img src="https://cards.scryfall.io/normal/front/d/0/d0d484a6-5610-4f1d-95ec-eda273c255e4.jpg" width="140" alt="Boggart Trawler // Boggart Bog"></a><br><b>1</b> Boggart Trawler // Boggart Bog</td>
-</tr>
-</table>
-
 ### vampires · 16
 
 <sub>t:vampire</sub>
@@ -100,7 +59,7 @@
 </tr>
 </table>
 
-### t:creature · 8
+### t:creature · 11
 
 <table>
 <tr>
@@ -114,15 +73,10 @@
 <td align="center" valign="top"><a href="https://scryfall.com/card/msc/215/solemn-simulacrum"><img src="https://cards.scryfall.io/normal/front/d/a/daafd816-f7c1-4630-9e5c-a1e5db570a35.jpg" width="140" alt="Solemn Simulacrum"></a><br><b>1</b> Solemn Simulacrum</td>
 <td align="center" valign="top"><a href="https://scryfall.com/card/dsc/142/gray-merchant-of-asphodel"><img src="https://cards.scryfall.io/normal/front/0/0/00d001d0-fd29-4b7c-9d0e-9131b995f910.jpg" width="140" alt="Gray Merchant of Asphodel"></a><br><b>1</b> Gray Merchant of Asphodel</td>
 <td align="center" valign="top"><a href="https://scryfall.com/card/m20/43/agent-of-treachery"><img src="https://cards.scryfall.io/normal/front/c/c/cc6686e6-4535-49be-b0b3-e76464656cd2.jpg" width="140" alt="Agent of Treachery"></a><br><b>1</b> Agent of Treachery</td>
-</tr>
-</table>
-
-### added · 3
-
-<table>
-<tr>
 <td align="center" valign="top"><a href="https://scryfall.com/card/ltr/103/orcish-bowmasters"><img src="https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg" width="140" alt="Orcish Bowmasters"></a><br><b>1</b> Orcish Bowmasters</td>
 <td align="center" valign="top"><a href="https://scryfall.com/card/ecc/85/shriekmaw"><img src="https://cards.scryfall.io/normal/front/e/d/ed2d62c2-85c9-4fd4-8a7e-0017640606be.jpg" width="140" alt="Shriekmaw"></a><br><b>1</b> Shriekmaw</td>
+</tr>
+<tr>
 <td align="center" valign="top"><a href="https://scryfall.com/card/otc/231/hostage-taker"><img src="https://cards.scryfall.io/normal/front/c/1/c168af49-acae-45de-8c62-0e6d1006f325.jpg" width="140" alt="Hostage Taker"></a><br><b>1</b> Hostage Taker</td>
 </tr>
 </table>
@@ -172,5 +126,46 @@
 </tr>
 <tr>
 <td align="center" valign="top"><a href="https://scryfall.com/card/woe/76/virtue-of-knowledge-vantress-visions"><img src="https://cards.scryfall.io/normal/front/d/f/df606cf5-67dc-46f4-8c79-1d2f1d054391.jpg" width="140" alt="Virtue of Knowledge // Vantress Visions"></a><br><b>1</b> Virtue of Knowledge // Vantress Visions</td>
+</tr>
+</table>
+
+### land · 39
+
+<sub>t:land</sub>
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="https://scryfall.com/card/drc/20/accursed-duneyard"><img src="https://cards.scryfall.io/normal/front/b/d/bd9e6ba8-1c5e-4416-8bff-90db3b3b1f41.jpg" width="140" alt="Accursed Duneyard"></a><br><b>1</b> Accursed Duneyard</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/uma/236/ancient-tomb"><img src="https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg" width="140" alt="Ancient Tomb"></a><br><b>1</b> Ancient Tomb</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/trk/278/blood-crypt"><img src="https://cards.scryfall.io/normal/front/1/b/1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316.jpg" width="140" alt="Blood Crypt"></a><br><b>1</b> Blood Crypt</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mh3/216/bloodstained-mire"><img src="https://cards.scryfall.io/normal/front/5/7/579743fe-f71e-4cb2-8629-d6b02ed1591d.jpg" width="140" alt="Bloodstained Mire"></a><br><b>1</b> Bloodstained Mire</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mh2/301/cabal-coffers"><img src="https://cards.scryfall.io/normal/front/e/1/e1efb0d3-2c72-46ff-bdc1-1069967365a0.jpg" width="140" alt="Cabal Coffers"></a><br><b>1</b> Cabal Coffers</td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://scryfall.com/card/trc/521/command-tower"><img src="https://cards.scryfall.io/normal/front/a/7/a73297d2-580c-4174-a427-265f6916d09f.jpg" width="140" alt="Command Tower"></a><br><b>1</b> Command Tower</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/znr/111/malakir-rebirth-malakir-mire"><img src="https://cards.scryfall.io/normal/front/6/0/609d3ecf-f88d-4268-a8d3-4bf2bcf5df60.jpg" width="140" alt="Malakir Rebirth // Malakir Mire"></a><br><b>1</b> Malakir Rebirth // Malakir Mire</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mh2/248/marsh-flats"><img src="https://cards.scryfall.io/normal/front/9/d/9db3ba6d-eb7f-4f5b-9a3b-c6239c3baa42.jpg" width="140" alt="Marsh Flats"></a><br><b>1</b> Marsh Flats</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/ths/223/nykthos-shrine-to-nyx"><img src="https://cards.scryfall.io/normal/front/8/3/834b27a0-dfd7-4f96-8cde-cacac4b24acc.jpg" width="140" alt="Nykthos, Shrine to Nyx"></a><br><b>1</b> Nykthos, Shrine to Nyx</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mh3/303/phyrexian-tower"><img src="https://cards.scryfall.io/normal/front/0/b/0b47f6d2-9f65-47a4-bfc4-15619befe53d.jpg" width="140" alt="Phyrexian Tower"></a><br><b>1</b> Phyrexian Tower</td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mh3/224/polluted-delta"><img src="https://cards.scryfall.io/normal/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg" width="140" alt="Polluted Delta"></a><br><b>1</b> Polluted Delta</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mkm/266/raucous-theater"><img src="https://cards.scryfall.io/normal/front/b/5/b598c93e-dae1-4d71-a9e4-917abf76d2d0.jpg" width="140" alt="Raucous Theater"></a><br><b>1</b> Raucous Theater</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mh2/254/scalding-tarn"><img src="https://cards.scryfall.io/normal/front/7/1/71e491c5-8c07-449b-b2f1-ffa052e6d311.jpg" width="140" alt="Scalding Tarn"></a><br><b>1</b> Scalding Tarn</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/trk/298/steam-vents"><img src="https://cards.scryfall.io/normal/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg" width="140" alt="Steam Vents"></a><br><b>1</b> Steam Vents</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mdd/296/swamp"><img src="https://cards.scryfall.io/normal/front/b/2/b233b117-9369-45c1-80c5-cc857386b6be.jpg" width="140" alt="Swamp"></a><br><b>16</b> Swamp</td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mkm/269/thundering-falls"><img src="https://cards.scryfall.io/normal/front/1/7/17260fff-b239-4af4-9306-3236ae3fa5a5.jpg" width="140" alt="Thundering Falls"></a><br><b>1</b> Thundering Falls</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/frc/16/turbulent-crater"><img src="https://cards.scryfall.io/normal/front/0/c/0cb04417-063e-45f7-86d3-7648111d04d7.jpg" width="140" alt="Turbulent Crater"></a><br><b>1</b> Turbulent Crater</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/frc/18/turbulent-wetlands"><img src="https://cards.scryfall.io/normal/front/8/d/8d86f7f8-492d-4e19-8b61-39084c6299ac.jpg" width="140" alt="Turbulent Wetlands"></a><br><b>1</b> Turbulent Wetlands</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mkm/270/undercity-sewers"><img src="https://cards.scryfall.io/normal/front/2/b/2b5801fb-2026-4f25-98bc-ebb2f99684b9.jpg" width="140" alt="Undercity Sewers"></a><br><b>1</b> Undercity Sewers</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/tsr/287/urborg-tomb-of-yawgmoth"><img src="https://cards.scryfall.io/normal/front/9/e/9e1a9e38-6ffc-490f-b0be-23ba4e8204c6.jpg" width="140" alt="Urborg, Tomb of Yawgmoth"></a><br><b>1</b> Urborg, Tomb of Yawgmoth</td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mh2/260/verdant-catacombs"><img src="https://cards.scryfall.io/normal/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg" width="140" alt="Verdant Catacombs"></a><br><b>1</b> Verdant Catacombs</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/trk/306/watery-grave"><img src="https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg" width="140" alt="Watery Grave"></a><br><b>1</b> Watery Grave</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/snc/260/xanders-lounge"><img src="https://cards.scryfall.io/normal/front/5/4/54f449ff-4025-465e-9ec5-a5cf42c4c9d3.jpg" width="140" alt="Xander's Lounge"></a><br><b>1</b> Xander's Lounge</td>
+<td align="center" valign="top"><a href="https://scryfall.com/card/mh3/243/boggart-trawler-boggart-bog"><img src="https://cards.scryfall.io/normal/front/d/0/d0d484a6-5610-4f1d-95ec-eda273c255e4.jpg" width="140" alt="Boggart Trawler // Boggart Bog"></a><br><b>1</b> Boggart Trawler // Boggart Bog</td>
 </tr>
 </table>

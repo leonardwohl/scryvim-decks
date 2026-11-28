@@ -1,32 +1,6 @@
 // Commander
 1 Evelyn, the Covetous
 
-// land (t:land)
-1 Accursed Duneyard
-1 Ancient Tomb
-1 Blood Crypt
-1 Bloodstained Mire
-1 Cabal Coffers
-1 Command Tower
-1 Malakir Rebirth // Malakir Mire
-1 Marsh Flats
-1 Nykthos, Shrine to Nyx
-1 Phyrexian Tower
-1 Polluted Delta
-1 Raucous Theater
-1 Scalding Tarn
-1 Steam Vents
-16 Swamp
-1 Thundering Falls
-1 Turbulent Crater
-1 Turbulent Wetlands
-1 Undercity Sewers
-1 Urborg, Tomb of Yawgmoth
-1 Verdant Catacombs
-1 Watery Grave
-1 Xander's Lounge
-1 Boggart Trawler // Boggart Bog
-
 // vampires (t:vampire)
 1 Insolent Neonate
 1 Master of Dark Rites
@@ -63,8 +37,6 @@
 1 Solemn Simulacrum
 1 Gray Merchant of Asphodel
 1 Agent of Treachery
-
-// added
 1 Orcish Bowmasters
 1 Shriekmaw
 1 Hostage Taker
@@ -97,3 +69,29 @@
 1 Panharmonicon
 1 Vedalken Orrery
 1 Virtue of Knowledge // Vantress Visions
+
+// land (t:land)
+1 Accursed Duneyard
+1 Ancient Tomb
+1 Blood Crypt
+1 Bloodstained Mire
+1 Cabal Coffers
+1 Command Tower
+1 Malakir Rebirth // Malakir Mire
+1 Marsh Flats
+1 Nykthos, Shrine to Nyx
+1 Phyrexian Tower
+1 Polluted Delta
+1 Raucous Theater
+1 Scalding Tarn
+1 Steam Vents
+16 Swamp
+1 Thundering Falls
+1 Turbulent Crater
+1 Turbulent Wetlands
+1 Undercity Sewers
+1 Urborg, Tomb of Yawgmoth
+1 Verdant Catacombs
+1 Watery Grave
+1 Xander's Lounge
+1 Boggart Trawler // Boggart Bog
