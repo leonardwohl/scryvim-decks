@@ -1,17 +1,14 @@
 // cards (id:wubrg)
-// ninjas? (id:bu) 
-// synergy (id:bu (o:ninja or o:"enters"))
-// pirates/affinity (id:ru) 
-// synergy (id:ru (o:pirate or o:affinity or o:artifacts or o:"each artifact you"))
-// sac/artifacts (id:br)
-// battles/delirium? (id:rg) 
-// morph/manifest (id:gu) 
-// melee/myriad living weapon tokens (id:rw) 
-// multiplayer (o:myriad or o:melee)
-// sac creatures/reanimate? (id:wb) 
-// delirium (id:bg) 
-// cats/tokens (id:wg)
-// flicker (id:wu)
+// ninjas? (id:bu (t:ninja or o:ninja or ( mv<3 (o:flying or o:blocked or o:deathtouch or (t:creature o:enters)))))
+// pirates/affinity (id:ru (t:pirate or o:pirate or otag:artifact-count-matters or otag:synergy-artifact or (o:sacrifice o:artifact) or o:treasure) 
+// sac/artifacts (id:br (o:sacrifice or o:treasure or o:create))
+// battles/delirium? (id:rg (t:battle or o:battle or o:graveyard or o:delirium or otag:castable-from-graveyard or o:unearth)) 
+// manifest dread (id:gu (o:"face up" or o:manifest or o:delirium or o:graveyard or o:morph)) 
+// myriad/mobilize (id:rw (o:myriad or o:mobilize or (o:create o:creature) or (o:damage o:player o:when))) 
+// lifegain (id:wb (o:life)) 
+// delirium (id:bg (o:delirium or o:graveyard or o:mill)) 
+// cats/tokens (id:wg (t:cat or (o:creature o:you o:control)))
+// flicker (id:wu (o:enters or otag:flicker))
 
 // delirium instants ((c=g or c=b or c=r) t:instant)
 // delirium sorcereries ((c=g or c=b or c=r) t:sorcery)
@@ -122,7 +119,6 @@
 1 Growing Dread
 1 Oblivious Bookworm
 1 Secret Plans
-1 Gor Muldrak, Amphinologist
 1 Unnatural Summons
 1 Uro, Titan of Nature's Wrath
 1 Zimone, Mystery Unraveler
@@ -175,7 +171,6 @@
 1 Whitemane Lion
 1 Adeline, Resplendent Cathar
 1 Arahbo, the First Fang
-1 Blade Splicer
 1 Brimaz, King of Oreskos
 1 Cat Collector
 1 Crib Swap
@@ -183,7 +178,6 @@
 1 Dalkovan Packbeasts
 1 Emeritus of Truce
 1 Ethrimik, Imagined Fiend
-1 Flickerwisp
 1 Hammers of Moradin
 1 Inspiring Overseer
 1 King of the Pride
@@ -380,7 +374,6 @@
 1 Port Razer
 1 Firbolg Flutist
 1 Depthshaker Titan
-// (t:artifact t:creature)
 1 Furnace Hellkite
 1 Dowsing Device // Geode Grotto
 1 Great Furnace
@@ -388,24 +381,20 @@
 // green (id=g)
 1 Fang of Shigeki
 1 Gnarlwood Dryad
-1 Haywire Mite
 1 Noxious Revival
 1 Patchwork Beastie
 1 Rancor
-1 Ambush Viper
 1 Den Protector
 1 Harrowing Swarm
 1 Hungry Lynx
 1 Invasion of Ikoria
 1 Invasion of Ixalan
-1 Kappa Tech-Wrecker
 1 Lignify
 1 Masked Vandal
 1 Nervous Gardener
 1 Printlifter Ooze
 1 Scythecat Cub
 1 Shigeki, Jukai Visionary
-1 Springheart Nantuko
 1 Chomping Changeling
 1 Courser of Kruphix
 1 Deathmist Raptor
@@ -418,7 +407,6 @@
 1 Pridemalkin
 1 Rampant Frogantua
 1 Six
-1 Skullwinder
 1 Song of the Dryads
 1 Tarmogoyf Nest
 1 Under the Skin
@@ -437,10 +425,8 @@
 1 Entourage of Trest
 1 Invasion of Shandalar // Leyline Surge
 1 Keeper of Fables
-1 Spring-Leaf Avenger
 1 Whisperwood Elemental
 1 Curator Beastie
-1 Dawnglade Regent
 1 Experimental Lab // Staff Room
 1 Walk-In Closet // Forgotten Cellar
 1 Moldering Gym // Weight Room
