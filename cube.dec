@@ -56,19 +56,24 @@
 1 Mayhem Devil
 1 Obosh, the Preypiercer
 1 Blood Crypt
+1 Bloodsoaked Insight // Sanguine Morass
 1 Drossforge Bridge
 1 Sulfurous Springs
 
 // (id=rg)
 1 Beastie Beatdown
 1 Invasion of Ergamon
+1 Ruination Rioter
 1 Wildfire Wickerfolk
 1 Bello, Bard of the Brambles
+1 Peer Past the Veil
 1 Xenagos, God of Revels
 1 Pyrewood Gearhulk
 1 Karplusan Forest
+1 Kessig Wolf Run
 1 Slagwoods Bridge
 1 Stomping Ground
+1 Stump Stomp // Burnwillow Clearing
 // bellos (id:rg -t:creature mv>3 (t:artifact or t:enchantment))
 
 // (id=gw)
@@ -79,11 +84,11 @@
 1 Pride Sovereign
 1 Arahbo, Roar of the World
 1 Brushland
+1 Strength of the Harvest // Haven of the Harvest
 1 Temple Garden
 1 Thornglint Bridge
 
 // (id=wb)
-1 Imperious Oligarch
 1 Karlov of the Ghost Council
 1 Lunar Convocation
 1 Priest of Fell Rites
@@ -94,8 +99,10 @@
 1 Invasion of Tolvada // The Broken Sky
 1 Knights of the Black Rose
 1 Caves of Koilos
+1 Glasswing Grace // Age-Graced Chapel
 1 Godless Shrine
 1 Goldmire Bridge
+1 Vault of the Archangel
 
 // (id=bg)
 1 Grim Flayer
@@ -109,6 +116,7 @@
 1 Darkmoss Bridge
 1 Llanowar Wastes
 1 Overgrown Tomb
+1 Revitalizing Repast // Old-Growth Grove
 
 // (id=gu)
 1 Growing Dread
@@ -118,6 +126,7 @@
 1 Unnatural Summons
 1 Uro, Titan of Nature's Wrath
 1 Zimone, Mystery Unraveler
+1 Alchemist's Refuge
 1 Breeding Pool
 1 Tanglepool Bridge
 1 Yavimaya Coast
@@ -129,25 +138,26 @@
 1 Jackdaw
 1 Ludevic, Necro-Alchemist
 1 Iron Man, Master of Machines
-1 Storm the Vault // Vault of Catlacan
+1 Rush of Inspiration // Crackling Falls
 1 Shivan Reef
 1 Silverbluff Bridge
 1 Steam Vents
+1 Storm the Vault // Vault of Catlacan
 
 // (id=rw)
+1 Arabella, Abandoned Doll
 1 Forth Eorlingas!
 1 Windcrag Siege
+1 Nelly Borca, Impulsive Accuser
 1 Neyali, Suns' Vanguard
 1 Adriana, Captain of the Guard
 1 Duke Ulder Ravengard
-1 Arabella, Abandoned Doll
-1 Nelly Borca, Impulsive Accuser
 1 Battlefield Forge
+1 Legion Leadership // Legion Stronghold
 1 Rustvale Bridge
 1 Sacred Foundry
 
-// (id=w)
-1 Dusk Rose Reliquary
+// white (id=w)
 1 Ephemerate
 1 Garrison Cat
 1 Ocelot Pride
@@ -156,23 +166,18 @@
 1 Ainok Strike Leader
 1 Airbender Ascension
 1 Ajani's Pridemate
-1 Assembly Specialist
 1 Charming Prince
 1 Helpful Hunter
-1 Invasion Reinforcements
 1 Lion Sash
 1 Phelia, Exuberant Shepherd
-1 Rescuer Chwinga
-1 Resolute Reinforcements
-1 skrelv's hive
 1 Spirited Companion
-1 Tithe Taker
 1 Voice of Victory
 1 Whitemane Lion
 1 Adeline, Resplendent Cathar
 1 Arahbo, the First Fang
 1 Blade Splicer
 1 Brimaz, King of Oreskos
+1 Cat Collector
 1 Crib Swap
 1 Custodi Soulcaller
 1 Dalkovan Packbeasts
@@ -180,13 +185,12 @@
 1 Ethrimik, Imagined Fiend
 1 Flickerwisp
 1 Hammers of Moradin
+1 Inspiring Overseer
 1 King of the Pride
-1 Kinsbaile Courier
 1 Kutzil's Flanker
 1 Prava of the Steel Legion
 1 Prideful Parent
 1 Radiant Destiny
-1 Roving Harper
 1 Touch the Spirit Realm
 1 White Plume Adventurer
 1 Battle Angels of Tyr
@@ -206,14 +210,14 @@
 1 Windshaper Planetar
 1 Angel of Indemnity
 1 Archon of Coronation
-1 Belonging
 1 Protector of the Crown
-1 Legion Loyalty
 1 Ancient Den
 
-// (id=u)
+// blue (id=u)
 1 Brainstorm
 1 Consider
+1 Arcane Denial
+1 Sink into Stupor // Soporific Springs
 1 Gudul Lurker
 1 Spectral Sailor
 1 Thousand-Faced Shadow
@@ -227,14 +231,12 @@
 1 Snapcaster Mage
 1 Staunch Crewmate
 1 Stay Hidden, Stay Silent
-1 Willbender
 1 Abhorrent Oculus
 1 Brainsurge
 1 Corsair Captain
 1 Cryptic Coat
 1 Cursed Windbreaker
 1 Fall from Favor
-1 Ghost of Ramirez DePietro
 1 Glitch Interpreter
 1 Malcolm, Keen-Eyed Navigator
 1 Mist-Syndicate Naga
@@ -259,7 +261,6 @@
 1 They Came from the Pipes
 1 Thoughtcast
 1 Underwater Tunnel // Slimy Aquarium
-1 Vesuvan Shapeshifter
 1 Kappa Cannoneer
 1 Shimmer Dragon
 1 Steelfin Whale
@@ -268,7 +269,7 @@
 1 Krang, Master Mind
 1 Seat of the Synod
 
-// (id=b)
+// black (id=b)
 1 Ashnod, Flesh Mechanist
 1 Changeling Outcast
 1 Eye Collector
@@ -325,15 +326,14 @@
 1 Vault of Whispers
 
 
-// (id=r)
+// red (id=r)
 1 Dragon's Rage Channeler
+1 Faithless Looting
 1 Fanatical Firebrand
 1 Galvanic Blast
-1 Goldhound
 1 Impulsive Pilferer
 1 Ragavan, Nimble Pilferer
 1 Reckless Lackey
-1 Taunting Kobold
 1 Turn Inside Out
 1 Unholy Heat
 1 Violent Urge
@@ -345,54 +345,47 @@
 1 Genasi Enforcers
 1 Impact Tremors
 1 Improvised Arsenal
-1 Insufferable Balladeer
 1 Invasion of Mercadia
 1 Invasion of Tarkir
 1 Kari Zev, Skyship Raider
 1 Reckless Fireweaver
-1 Shocking Sharpshooter
-1 Besmirch
+1 Molten Gatekeeper
 1 Breeches, Eager Pillager
 1 Breya's Apprentice
 1 Broadside Bombardiers
 1 Captain Lannery Storm
 1 Coastline Marauders
-1 Coronation of Chaos
 1 Crime Novelist
+1 Detective's Phoenix
 1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki
-1 Gadrak, the Crown-Scourge
 1 Plundering Pirate
 1 Professional Face-Breaker
+1 Squee, Dubious Monarch
+1 Tersa Lightshatter
 1 The Rollercrusher Ride
 1 Vaan, Street Thief
-1 Warmaker Gunship
 1 Weftstalker Ardent
-1 Welding Sparks
+1 Wheel of Fortune
 1 Bloodboil Sorcerer
 1 Caves of Chaos Adventurer
 1 Crimson Fleet Commodore
 1 Elturel Survivors
 1 Emberwilde Captain
-1 Enduring Courage
 1 Fathom Fleet Swordjack
 1 Gemcutter Buccaneer
-1 Grenzo's Ruffians
 1 Outpost Siege
 1 Rampaging Raptor
 1 Stirring Bard
-1 Storm-Kiln Artist
-1 Treasonous Ogre
 1 Coercive Recruiter
 1 Port Razer
-1 Bloodthirster
 1 Firbolg Flutist
-1 Gnoll War Band
 1 Depthshaker Titan
+// (t:artifact t:creature)
 1 Furnace Hellkite
 1 Dowsing Device // Geode Grotto
 1 Great Furnace
 
-// (id=g)
+// green (id=g)
 1 Fang of Shigeki
 1 Gnarlwood Dryad
 1 Haywire Mite
@@ -455,53 +448,48 @@
 1 Tree of Tales
 
 // (id=c -t:land)
-1 Flayer Husk
 1 Gingerbrute
 1 Skullclamp
 1 Tarrian's Soulcleaver
 1 Universal Automaton
 1 Arcbound Ravager
 1 Bloodthirsty Blade
-1 Genesis Chamber
-1 Ichor Wellspring
 1 Metallic Mimic
 1 Mortarpod
-1 Myr Sire
-1 Nimblewright Schematic
 1 Blasting Station
 1 Etched Champion
 1 Nettlecyst
-1 Pilgrim's Eye
-1 Stridehangar Automaton
 1 Trailblazer's Torch
 1 Dissection Tools
 1 Sojourner's Companion
 
 // (t=land)
-1 Alchemist's Refuge
-1 Blighted Woodland
+1 Boggart Trawler // Boggart Bog
+1 Bridgeworks Battle // Tanglespan Bridgeworks
 1 Buried Ruin
-1 Darksteel Citadel
+1 Disciple of Freyalise // Garden of Freyalise
+1 Fell the Profane // Fell Mire
 1 Fountainport
-1 High Market
-1 Inventors' Fair
-1 Kessig Wolf Run
-1 Muraganda Raceway
+1 Hydroelectric Specimen // Hydroelectric Laboratory
 1 Phyrexian Tower
+1 Pinnacle Monk // Mystic Peak
+1 Razorgrass Ambush // Razorgrass Field
 1 Rogue's Passage
 1 Secluded Starforge
 1 Strip Mine
+1 Sundering Eruption // Volcanic Fissure
 1 Three Tree City
 1 Throne of the High City
 1 Urza's Saga
-1 Vault of the Archangel
-1 Wasteland
+1 Witch Enchanter // Witch-Blessed Meadow
  
 // (c>2)
 1 Zurgo Stormrender
-1 Marisi, Breaker of the Coil
 1 Queen Marchesa
 1 Rin and Seri, Inseparable
 
 1 Jegantha, the Wellspring
 1 Tasigur, the Golden Fang
+
+1 Hex Parasite
+
