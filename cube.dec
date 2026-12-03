@@ -1,6 +1,6 @@
-// cards (id:wubrg)
+// count cards
 // ninjas? (id:bu (t:ninja or o:ninja or ( mv<3 (o:flying or o:blocked or o:deathtouch or (t:creature o:enters)))))
-// pirates/affinity (id:ru (t:pirate or o:pirate or otag:artifact-count-matters or otag:synergy-artifact or (o:sacrifice o:artifact) or o:treasure) 
+// pirates/affinity (id:ru (t:pirate or o:pirate or otag:artifact-count-matters or otag:synergy-artifact or (o:sacrifice o:artifact) or o:treasure))
 // sac/artifacts (id:br (o:sacrifice or o:treasure or o:create))
 // battles/delirium? (id:rg (t:battle or o:battle or o:graveyard or o:delirium or otag:castable-from-graveyard or o:unearth)) 
 // manifest dread (id:gu (o:"face up" or o:manifest or o:delirium or o:graveyard or o:morph)) 
@@ -16,35 +16,42 @@
 // delirium artifact ((c=g or c=b or c=r) t:artifact)
 // delirium extras ((c=g or c=b or c=r) (t:battle or t:kindred))
 
-// (id=wu)
+// (mv=2)
+//(mv=3)
+// (mv=4)
+// (mv=5)
+// (mv=6)
+// (mv=7)
+// (otag:removal c:w)
+// (otag:removal c:u)
+// (otag:removal-creature c:b)
+// (otag:removal-creature c:r)
+// (otag:removal c:g)
+
+// azorius (id=wu)
 1 Abuelo, Ancestral Echo
 1 Soulherder
 1 Brago, King Eternal
 1 Niko, Light of Hope
 1 Oji, the Exquisite Blade
 1 Yorion, Sky Nomad
-1 Adarkar Wastes
 1 Hallowed Fountain
 1 Razortide Bridge
 
-// (id=ub)
+// dimir ninjas (id=ub)
 1 Baleful Strix
-1 Nashi, Searcher in the Dark
 1 Satoru, the Infiltrator
 1 Silver-Fur Master
 1 Araumi of the Dead Tide
-1 Satoru Umezawa
 1 Yuriko, the Tiger's Shadow
 1 Ingenious Infiltrator
 1 Jon Irenicus, Shattered One
 1 Rilsa Rael, Kingpin
 1 Gyruda, Doom of Depths
 1 Mistvault Bridge
-1 Underground River
 1 Watery Grave
 
 // (id=br)
-1 Cranial Ram
 1 Invasion of Azgol
 1 Juri, Master of the Revue
 1 Oni-Cult Anvil
@@ -55,7 +62,6 @@
 1 Blood Crypt
 1 Bloodsoaked Insight // Sanguine Morass
 1 Drossforge Bridge
-1 Sulfurous Springs
 
 // (id=rg)
 1 Beastie Beatdown
@@ -66,7 +72,6 @@
 1 Peer Past the Veil
 1 Xenagos, God of Revels
 1 Pyrewood Gearhulk
-1 Karplusan Forest
 1 Kessig Wolf Run
 1 Slagwoods Bridge
 1 Stomping Ground
@@ -80,22 +85,18 @@
 1 Mirri, Weatherlight Duelist
 1 Pride Sovereign
 1 Arahbo, Roar of the World
-1 Brushland
 1 Strength of the Harvest // Haven of the Harvest
 1 Temple Garden
 1 Thornglint Bridge
 
 // (id=wb)
 1 Karlov of the Ghost Council
-1 Lunar Convocation
 1 Priest of Fell Rites
 1 Syr Vondam, Sunstar Exemplar
 1 Lurrus of the Dream-Den
 1 Tymna the Weaver
 1 Elenda, the Dusk Rose
-1 Invasion of Tolvada // The Broken Sky
 1 Knights of the Black Rose
-1 Caves of Koilos
 1 Glasswing Grace // Age-Graced Chapel
 1 Godless Shrine
 1 Goldmire Bridge
@@ -111,7 +112,6 @@
 1 Umori, the Collector
 1 Rendmaw, Creaking Nest
 1 Darkmoss Bridge
-1 Llanowar Wastes
 1 Overgrown Tomb
 1 Revitalizing Repast // Old-Growth Grove
 
@@ -125,7 +125,6 @@
 1 Alchemist's Refuge
 1 Breeding Pool
 1 Tanglepool Bridge
-1 Yavimaya Coast
 
 // (id=ur)
 1 Bjorna, Nightfall Alchemist
@@ -135,7 +134,6 @@
 1 Ludevic, Necro-Alchemist
 1 Iron Man, Master of Machines
 1 Rush of Inspiration // Crackling Falls
-1 Shivan Reef
 1 Silverbluff Bridge
 1 Steam Vents
 1 Storm the Vault // Vault of Catlacan
@@ -148,7 +146,6 @@
 1 Neyali, Suns' Vanguard
 1 Adriana, Captain of the Guard
 1 Duke Ulder Ravengard
-1 Battlefield Forge
 1 Legion Leadership // Legion Stronghold
 1 Rustvale Bridge
 1 Sacred Foundry
@@ -174,8 +171,6 @@
 1 Brimaz, King of Oreskos
 1 Cat Collector
 1 Crib Swap
-1 Custodi Soulcaller
-1 Dalkovan Packbeasts
 1 Emeritus of Truce
 1 Ethrimik, Imagined Fiend
 1 Hammers of Moradin
@@ -192,7 +187,7 @@
 1 Felidar Retreat
 1 Felidar Savior
 1 Flickering Hound
-1 hero of bladehold
+1 Hero of bladehold
 1 Leonin Warleader
 1 Morningtide's Light
 1 Palace Jailer
@@ -202,14 +197,11 @@
 1 Goliath Paladin
 1 Regal Caracal
 1 Windshaper Planetar
-1 Angel of Indemnity
 1 Archon of Coronation
-1 Protector of the Crown
 1 Ancient Den
 
 // blue (id=u)
 1 Brainstorm
-1 Consider
 1 Arcane Denial
 1 Sink into Stupor // Soporific Springs
 1 Gudul Lurker
@@ -222,8 +214,6 @@
 1 Oaken Siren
 1 Reality Shift
 1 Siren's Ruse
-1 Snapcaster Mage
-1 Staunch Crewmate
 1 Stay Hidden, Stay Silent
 1 Abhorrent Oculus
 1 Brainsurge
@@ -238,7 +228,6 @@
 1 Reverend Mother Jessica
 1 Sailor of Means
 1 Slippery Scoundrel
-1 Spellseeker
 1 Warden of Evos Isle
 1 Aarakocra Sneak
 1 Amphin Mutineer
@@ -247,7 +236,6 @@
 1 Bigfin Bouncer
 1 Kitesail Skirmisher
 1 Ninja of the Deep Hours
-1 Phyrexian Metamorph
 1 Feywild Caretaker
 1 Higure, the Still Wind
 1 Keeper of Keys
@@ -257,10 +245,8 @@
 1 Underwater Tunnel // Slimy Aquarium
 1 Kappa Cannoneer
 1 Shimmer Dragon
-1 Steelfin Whale
 1 Tomb of Horrors Adventurer
 1 Thought Monitor
-1 Krang, Master Mind
 1 Seat of the Synod
 
 // black (id=b)
@@ -296,7 +282,6 @@
 1 Eyeblight's Ending
 1 Grave Researcher // Reanimate
 1 Nashi, Moon Sage's Scion
-1 Ninja Teen
 1 Ninja's Blades
 1 Ophiomancer
 1 Reaper's Scythe
@@ -333,13 +318,10 @@
 1 Violent Urge
 1 Bloodbraid Marauder
 1 Demand Answers
-1 Dire Fleet Daredevil
 1 Fear of Missing Out
 1 Firebender Ascension
 1 Genasi Enforcers
 1 Impact Tremors
-1 Improvised Arsenal
-1 Invasion of Mercadia
 1 Invasion of Tarkir
 1 Kari Zev, Skyship Raider
 1 Reckless Fireweaver
@@ -368,7 +350,6 @@
 1 Fathom Fleet Swordjack
 1 Gemcutter Buccaneer
 1 Outpost Siege
-1 Rampaging Raptor
 1 Stirring Bard
 1 Coercive Recruiter
 1 Port Razer
@@ -414,7 +395,6 @@
 1 War Historian
 1 Birthing Pod
 1 Esika's Chariot
-1 Guardian Project
 1 Hide in Plain Sight
 1 Icetill Explorer
 1 Invasion of Zendikar // Awakened Skyclave
@@ -465,18 +445,14 @@
 1 Secluded Starforge
 1 Strip Mine
 1 Sundering Eruption // Volcanic Fissure
-1 Three Tree City
 1 Throne of the High City
 1 Urza's Saga
 1 Witch Enchanter // Witch-Blessed Meadow
  
 // (c>2)
 1 Zurgo Stormrender
-1 Queen Marchesa
 1 Rin and Seri, Inseparable
 
 1 Jegantha, the Wellspring
-1 Tasigur, the Golden Fang
 
 1 Hex Parasite
-
