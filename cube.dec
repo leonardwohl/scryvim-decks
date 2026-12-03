@@ -17,12 +17,6 @@
 // delirium artifact ((c=g or c=b or c=r) t:artifact)
 // delirium extras ((c=g or c=b or c=r) (t:battle or t:kindred))
 
-// (mv=2 c=r)
-//(mv=3 c=r)
-// (mv=4 c=r)
-// (mv=5 c=r )
-// (mv=6 c=r )
-// (mv=7)
 // (otag:removal c:w)
 // (otag:removal c:u)
 // (otag:removal-creature c:b)
@@ -34,7 +28,7 @@
 // (c:b)
 // (c:u)
 
-// azorius (id=wu)
+// azorius flicker (id=wu)
 1 Abuelo, Ancestral Echo
 1 Soulherder
 1 Brago, King Eternal
@@ -57,7 +51,7 @@
 1 Mistvault Bridge
 1 Watery Grave
 
-// (id=br)
+// rakdos sac (id=br)
 1 Juri, Master of the Revue
 1 Oni-Cult Anvil
 1 Ayara, Widow of the Realm
@@ -68,7 +62,7 @@
 1 Bloodsoaked Insight // Sanguine Morass
 1 Drossforge Bridge
 
-// (id=rg)
+// gruul delirium (id=rg)
 1 Beastie Beatdown
 1 Invasion of Ergamon
 1 Wildfire Wickerfolk
@@ -81,7 +75,7 @@
 1 Stump Stomp // Burnwillow Clearing
 1 Jegantha, the Wellspring
 
-// (id=gw)
+// selesnya cats (id=gw)
 1 Solarium Sentry
 1 Kaheera, the Orphanguard
 1 Kutzil, Malamet Exemplar
@@ -94,7 +88,7 @@
 1 Rin and Seri, Inseparable
 1 Bast, Panther Goddess
 
-// (id=wb)
+// orzhov lifegain (id=wb)
 1 Karlov of the Ghost Council
 1 Tithe Drinker
 1 Lurrus of the Dream-Den
@@ -106,7 +100,7 @@
 1 Goldmire Bridge
 1 Vault of the Archangel
 
-// (id=bg)
+// golgari graveyard (id=bg)
 1 Grim Flayer
 1 Skull Prophet
 1 Gloomshrieker
@@ -118,7 +112,7 @@
 1 Overgrown Tomb
 1 Revitalizing Repast // Old-Growth Grove
 
-// (id=gu)
+// simic manifest (id=gu)
 1 Growing Dread
 1 Oblivious Bookworm
 1 Secret Plans
@@ -129,7 +123,7 @@
 1 Breeding Pool
 1 Tanglepool Bridge
 
-// (id=ur)
+// izzet pirate affinity (id=ur)
 1 Bjorna, Nightfall Alchemist
 1 Captain Storm, Cosmium Raider
 1 Invasion of Kaladesh
@@ -140,7 +134,7 @@
 1 Steam Vents
 1 Storm the Vault // Vault of Catlacan
 
-// (id=rw)
+// boros myriad (id=rw)
 1 Arabella, Abandoned Doll
 1 Forth Eorlingas!
 1 Windcrag Siege
