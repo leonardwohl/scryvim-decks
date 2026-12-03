@@ -1,0 +1,78 @@
+Nephilim Epochal
+
+# (t:creature)
+# (-t:creature)
+
+# changelings (o:changeling)
+1 Universal Automaton
+1 Amoeboid Changeling
+1 Masked Vandal
+1 Personify
+1 Shapesharer
+1 Springleaf Parade
+1 Black Market Connections
+1 Chomping Changeling
+1 Crib Swap
+1 Mirror Entity
+1 Mutable Explorer
+1 Realmwalker
+1 The Bears of Littjara
+1 Graveshifter
+1 Maskwood Nexus
+1 Orvar, the All-Form
+1 Moritte of the Frost
+1 Omni-Changeling
+1 Belonging
+1 Morophon, the Boundless
+1 Abundant Countryside
+
+// definitely nephilim (otag:tribal)
+1 Demonic Counsel
+1 Gemhide Sliver
+1 Great Divide Guide
+1 Insidious Roots
+1 Katilda, Dawnhart Prime
+1 Magda, Brazen Outlaw
+1 Manaweft Sliver
+1 Priest of Titania
+1 Pyre of Heroes
+1 Arachnogenesis
+1 Harmonic Sliver
+1 Knight Exemplar
+1 Tovolar, Dire Overlord // Tovolar, the Midnight Scourge
+1 Galadhrim Ambush
+1 Roaming Throne
+1 Salvation Swan
+1 Rukarumel, Biologist
+1 Tendershoot Dryad
+1 The Scarab God
+1 Voja, Jaws of the Conclave
+1 Thrumming Hivepool
+1 Avenger of Zendikar
+1 Cavern of Souls
+1 Path of Ancestry
+1 Riptide Laboratory
+1 Secluded Courtyard
+1 Swarmyard
+1 The World Tree
+1 Unclaimed Territory
+
+1 Springheart Nantuko
+1 Flickering Hound
+ 
+// dorks (otag:mana-dork)
+1 Bloom Tender
+1 Faeburrow Elder
+1 Ilysian Caryatid
+1 Trailtracker Scout
+1 Tender Wildguide
+
+
+# removal spells (otag:removal)
+# lands (t:land)
+1 Command Tower
+1 Forbidden Orchard
+1 Exotic Orchard
+1 City of Brass
+1 Mana Confluence
+1 Mutavault
