@@ -10,23 +10,12 @@
 // delirium (id:bg (o:delirium or o:graveyard or o:mill)) 
 // cats/tokens (id:wg (t:cat or (o:creature o:you o:control)))
 // flicker (id:wu (o:enters or otag:flicker))
-
+//
 // delirium instants ((c=g or c=b or c=r) t:instant)
 // delirium sorcereries ((c=g or c=b or c=r) t:sorcery)
 // delirium enchantment ((c=g or c=b or c=r) t:enchantment)
 // delirium artifact ((c=g or c=b or c=r) t:artifact)
 // delirium extras ((c=g or c=b or c=r) (t:battle or t:kindred))
-
-// (otag:removal c:w)
-// (otag:removal c:u)
-// (otag:removal-creature c:b)
-// (otag:removal-creature c:r)
-// (otag:removal c:g)
-// (c:r)
-// (c:g)
-// (c:w)
-// (c:b)
-// (c:u)
 
 // azorius flicker (id=wu)
 1 Abuelo, Ancestral Echo
@@ -146,6 +135,8 @@
 1 Rustvale Bridge
 1 Sacred Foundry
 
+// (c:w)
+// (otag:removal c:w)
 // white (id=w)
 1 Ephemerate
 1 Ocelot Pride
@@ -197,6 +188,8 @@
 1 Razorgrass Ambush // Razorgrass Field
 1 Witch Enchanter // Witch-Blessed Meadow
 
+// (c:u)
+// (otag:removal c:u)
 // blue (id=u)
 1 Brainstorm
 1 Arcane Denial
@@ -243,6 +236,8 @@
 1 Thought Monitor
 1 Seat of the Synod
 
+// (c:b)
+// (otag:removal-creature c:b)
 // black (id=b)
 1 Ashnod, Flesh Mechanist
 1 Changeling Outcast
@@ -291,7 +286,8 @@
 1 Midgar, City of Mako
 1 Vault of Whispers
 
-
+// (c:r)
+// (otag:removal-creature c:r)
 // red (id=r)
 1 Dragon's Rage Channeler
 1 Faithless Looting
@@ -341,6 +337,8 @@
 1 Dowsing Device // Geode Grotto
 1 Great Furnace
 
+// (c:g)
+// (otag:removal c:g)
 // green (id=g)
 1 Fang of Shigeki
 1 Gnarlwood Dryad
