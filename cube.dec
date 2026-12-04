@@ -70,12 +70,12 @@
 1 Kutzil, Malamet Exemplar
 1 Mirri, Weatherlight Duelist
 1 Pride Sovereign
+1 Sovereign Okinec Ahau
 1 Arahbo, Roar of the World
 1 Strength of the Harvest // Haven of the Harvest
 1 Temple Garden
 1 Thornglint Bridge
 1 Rin and Seri, Inseparable
-1 Bast, Panther Goddess
 
 // orzhov lifegain (id=wb)
 1 Karlov of the Ghost Council
@@ -342,7 +342,6 @@
 // green (id=g)
 1 Fang of Shigeki
 1 Gnarlwood Dryad
-1 Noxious Revival
 1 Patchwork Beastie
 1 Rancor
 1 Den Protector
@@ -390,6 +389,7 @@
 
 // (id=c -t:land)
 1 Gingerbrute
+1 Signal Pest
 1 Skullclamp
 1 Tarrian's Soulcleaver
 1 Universal Automaton
