@@ -18,7 +18,6 @@
 1 Expedition Map
 1 Timeless Witness
 1 Spelunking
-1 Wilderness Reclamation
 1 Dryad of the Ilysian Grove
 1 Aftermath Analyst
 1 Evacuation
@@ -62,6 +61,8 @@
 1 Haywire Mite
 1 Fauna Shaman
 1 Analyze the Pollen
+1 Springleaf Parade
+# (o:enters -t:land)
 1 Command Tower
 1 Island
 1 Tanglepool Bridge
