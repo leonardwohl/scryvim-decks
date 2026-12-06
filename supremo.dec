@@ -1,6 +1,15 @@
 // Commander
 1 Niv-Mizzet, Supreme
 
+// dragonstorm (t:dragon or o:dragon)
+1 Silverquill, the Disputant
+1 Lorehold, the Historian
+1 Niv-Mizzet Reborn
+1 Quandrix, the Proof
+1 Prismari, the Inspiration
+1 Witherbloom, the Balancer
+1 Dragonstorm
+
 // selesyna (c=wg)
 1 Eladamri's Call
 1 Reborn Hope
@@ -9,60 +18,54 @@
 
 // simic (c=gu)
 1 Growth Spiral
-1 Planar Genesis
+1 Mind into Matter
 1 Bring to Light
 1 Spring // Mind
 
 // izzet (c=ru)
 1 Expressive Iteration
-1 Galvanic Iteration
 1 Sorcerer Class
 1 Third Path Iconoclast
 1 Invert Polarity
 1 Prismari Command
-1 Rielle, the Everwise
-1 Saheeli, Sublime Artificer
-1 Expansion // Explosion
+1 Resonating Lute
 1 Rush of Inspiration
 
 // orzhov (c=wb)
 1 Priest of Fell Rites
 1 Debt to the Deathless
-1 Primevals' Glorious Rebirth
 
 // boros (c=rw)
-1 Deflecting Palm
 1 Thrilling Discovery
+1 Pursue the Past
 1 General Ferrous Rokiric
 1 Wear // Tear
 1 Legion Leadership
+1 Aziza, Mage Tower Captain
 
 // golgari (c=bg)
 1 Deathrite Shaman
 1 Assassin's Trophy
 1 Insidious Roots
-1 Tyvar, Jubilant Brawler
 1 Culling Ritual
 1 Revitalizing Repast
 
 // azorius (c=wu)
 1 Faithful Mending
 1 Vega, the Watcher
-1 Migratory Route
 1 Time Wipe
 
 // rakdos (c=rb)
 1 Kolaghan's Command
 1 Terminal Agony
-1 Cauldron Dance
 1 Bloodsoaked Insight
 
 // gruul (c=rg)
 1 Manamorphose
+1 Goramou the Coral-Taken
+1 Hit It!
 1 Worldsoul's Rage
 1 Dire-Strain Rampage
-1 Fires of Yavimaya
-1 Wreck and Rebuild
 1 Road // Ruin
 1 Stump Stomp
 
@@ -72,7 +75,6 @@
 1 Waterlogged Teachings
 
 // gate stuff (o:gate)
-1 Guild Summit
 1 Sage of the Maze
 1 Circuitous Route
 1 Baldur's Gate
@@ -103,12 +105,12 @@
 // ramp (otag:ramp)
 1 Sol Ring
 1 Arcane Signet
-1 Cryptolith Rite
 1 Chromatic Lantern
 1 Enduring Vitality
-1 Fallaji Wayfarer
+1 Springleaf Parade
 1 Widespread Thieving
 1 Verdant Eidolon
+1 Vraska, Soul of Stone
 
 1 Hero of Precinct One
 1 Lightning Greaves
@@ -118,8 +120,8 @@
 1 Sedgemoor Witch
 1 Anger
 1 Sandstorm Eidolon
-1 Whirlwind of Thought
-1 Niv-Mizzet Reborn
+
+// (t:land)
 1 Command Tower
 1 Exotic Orchard
 2 Forest
