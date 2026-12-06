@@ -116,8 +116,7 @@
 1 Bjorna, Nightfall Alchemist
 1 Captain Storm, Cosmium Raider
 1 Invasion of Kaladesh
-1 Jackdaw
-1 Iron Man, Master of Machines
+1 Malcolm, the Eyes
 1 Rush of Inspiration // Crackling Falls
 1 Silverbluff Bridge
 1 Steam Vents
@@ -136,14 +135,13 @@
 1 Sacred Foundry
 
 // (c:w)
-// (otag:removal c:w)
+// (otag:removal-creature c:w)
 // white (id=w)
 1 Ephemerate
 1 Ocelot Pride
 1 Sacred Cat
 1 Unwanted Remake
 1 Ainok Strike Leader
-1 Airbender Ascension
 1 Ajani's Pridemate
 1 Charming Prince
 1 Helpful Hunter
@@ -214,7 +212,8 @@
 1 Malcolm, Keen-Eyed Navigator
 1 Mist-Syndicate Naga
 1 Prosperous Thief
-1 Reverend Mother Jessica
+1 Glasspool Mimic // Glasspool Shore
+1 Cloud of Faeries
 1 Sailor of Means
 1 Slippery Scoundrel
 1 Aarakocra Sneak
@@ -301,7 +300,8 @@
 1 Violent Urge
 1 Demand Answers
 1 Fear of Missing Out
-1 Firebender Ascension
+1 Underworld Breach
+1 Hot Pursuit
 1 Genasi Enforcers
 1 Impact Tremors
 1 Invasion of Tarkir
