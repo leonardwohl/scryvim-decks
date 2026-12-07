@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Print the "Cards to buy" section for a PR description, for the deck changes
+# between two commits.
+#   .github/scripts/buylist-section <from> <to>
+# BUYLIST_LIMIT caps the list's length in characters (default 60000).
+set -euo pipefail
+
+from=$1
+to=$2
+LIMIT=${BUYLIST_LIMIT:-60000}
+
+list=$("$(dirname "$0")/../../buylist.sh" "$from" "$to")
+
+echo "### Cards to buy"
+echo
+echo "Per deck: \`+\` to buy, \`-\` freed up. Updated on every push (\`${to:0:7}\`); edits inside this section are overwritten."
+echo
+echo '```'
+if ((${#list} > LIMIT)); then
+  # Whole lines only, then say where the rest is.
+  printf '%s\n' "$list" | awk -v max="$LIMIT" '{ n += length($0) + 1; if (n > max) exit; print }'
+  echo '```'
+  echo
+  echo "_List truncated: too long for the description. Run \`./buylist.sh $from $to\` for all of it._"
+else
+  printf '%s\n' "$list"
+  echo '```'
+fi

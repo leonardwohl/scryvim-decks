@@ -1,10 +1,12 @@
 name: Cards to buy
 
-# After a PR into master is merged, comment on it with the cards each deck
-# gained and lost (see ./buylist.sh). Run it by hand for an already-merged PR.
+# On every push to a PR into master, keep a "Cards to buy" section at the end
+# of the PR description: the cards each deck gained and lost (see
+# ./buylist.sh). The rest of the description is left alone. Run it by hand to
+# fill in an existing PR.
 on:
   pull_request:
-    types: [closed]
+    types: [opened, synchronize, reopened]
     branches: [master]
   workflow_dispatch:
     inputs:
@@ -16,30 +18,38 @@ permissions:
   contents: read
   pull-requests: write
 
+# A newer push replaces a run still working on an older one.
+concurrency:
+  group: buylist-${{ github.event.pull_request.number || inputs.pr }}
+  cancel-in-progress: true
+
 jobs:
-  comment:
-    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
+  describe:
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
       PR: ${{ github.event.pull_request.number || inputs.pr }}
     steps:
+      # The PR's own commit, so the scripts come from the branch being described.
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.repository.default_branch }}
+          ref: refs/pull/${{ env.PR }}/head
           fetch-depth: 0
 
       - name: Find the PR's commits
         run: |
           read -r base head < <(gh pr view "$PR" --json baseRefOid,headRefOid --jq '"\(.baseRefOid) \(.headRefOid)"')
-          # The branch may be deleted after merging; GitHub keeps its commits here.
-          git fetch --no-tags origin "+refs/pull/$PR/head:refs/remotes/pr/head"
           # Where the branch left master, as ./buylist.sh uses locally.
           echo "FROM=$(git merge-base "$base" "$head")" >>"$GITHUB_ENV"
           echo "TO=$head" >>"$GITHUB_ENV"
 
-      - name: Comment
+      - name: Update the description
         run: |
-          .github/scripts/buylist-comment "$FROM" "$TO" >comment.md
-          cat comment.md
-          gh pr comment "$PR" --body-file comment.md
+          gh pr view "$PR" --json body --jq '.body // ""' >body.md
+          # GitHub caps a description at 65536 characters; the author's text comes first.
+          export BUYLIST_LIMIT=$((60000 - $(wc -c <body.md)))
+          ((BUYLIST_LIMIT > 1000)) || BUYLIST_LIMIT=1000
+          .github/scripts/buylist-section "$FROM" "$TO" >section.md
+          .github/scripts/update-body body.md section.md >new-body.md
+          cat section.md
+          gh pr edit "$PR" --body-file new-body.md

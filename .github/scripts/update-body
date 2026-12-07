@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Print a PR description with the buylist section swapped in.
+#   .github/scripts/update-body <description-file> <section-file>
+# The section sits between two HTML comment markers. An existing section is
+# replaced in place; otherwise it is added at the end. Everything outside the
+# markers is left as the author wrote it.
+set -euo pipefail
+
+awk -v section="$2" '
+  BEGIN { START = "<!-- buylist:start -->"; END_ = "<!-- buylist:end -->" }
+  function emit(   line) {
+    print START
+    while ((getline line < section) > 0) { sub(/\r$/, "", line); print line }
+    print END_
+  }
+  { sub(/\r$/, "") }
+  $0 == START && !done { for (i = 1; i <= n; i++) print lines[i]; emit(); inside = 1; done = 1; next }
+  inside { if ($0 == END_) inside = 0; next }
+  done { print; next }
+  { lines[++n] = $0 }
+  END {
+    if (done) exit
+    while (n > 0 && lines[n] ~ /^[ \t]*$/) n--
+    for (i = 1; i <= n; i++) print lines[i]
+    if (n > 0) print ""
+    emit()
+  }
+' "$1"
