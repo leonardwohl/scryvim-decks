@@ -1,0 +1,45 @@
+name: Cards to buy
+
+# After a PR into master is merged, comment on it with the cards each deck
+# gained and lost (see ./buylist.sh). Run it by hand for an already-merged PR.
+on:
+  pull_request:
+    types: [closed]
+    branches: [master]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: PR number
+        required: true
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  comment:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number || inputs.pr }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - name: Find the PR's commits
+        run: |
+          read -r base head < <(gh pr view "$PR" --json baseRefOid,headRefOid --jq '"\(.baseRefOid) \(.headRefOid)"')
+          # The branch may be deleted after merging; GitHub keeps its commits here.
+          git fetch --no-tags origin "+refs/pull/$PR/head:refs/remotes/pr/head"
+          # Where the branch left master, as ./buylist.sh uses locally.
+          echo "FROM=$(git merge-base "$base" "$head")" >>"$GITHUB_ENV"
+          echo "TO=$head" >>"$GITHUB_ENV"
+
+      - name: Comment
+        run: |
+          .github/scripts/buylist-comment "$FROM" "$TO" >comment.md
+          cat comment.md
+          gh pr comment "$PR" --body-file comment.md

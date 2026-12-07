@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # List the cards to buy (and the ones freed up) for the deck changes on a branch.
 #
-#   ./buylist                compare where this branch left master with its last commit
-#   ./buylist <base>         same, against another base branch
-#   ./buylist <from> <to>    compare two commits or branches exactly as given
+#   ./buylist.sh             compare where this branch left master with its last commit
+#   ./buylist.sh <base>      same, against another base branch
+#   ./buylist.sh <from> <to> compare two commits or branches exactly as given
 #
 # Each .dec file is a separate deck: cards are totalled per name (main deck,
 # commander, sideboard and maybeboard alike) and only the differences are
