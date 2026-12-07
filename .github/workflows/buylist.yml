@@ -46,8 +46,9 @@ jobs:
       - name: Update the description
         run: |
           gh pr view "$PR" --json body --jq '.body // ""' >body.md
-          # GitHub caps a description at 65536 characters; the author's text comes first.
-          export BUYLIST_LIMIT=$((60000 - $(wc -c <body.md)))
+          # GitHub caps a description at 65536 characters; the author's text comes
+          # first. Measure it without the old list, which is about to be replaced.
+          export BUYLIST_LIMIT=$((60000 - $(.github/scripts/update-body body.md /dev/null | wc -c)))
           ((BUYLIST_LIMIT > 1000)) || BUYLIST_LIMIT=1000
           .github/scripts/buylist-section "$FROM" "$TO" >section.md
           .github/scripts/update-body body.md section.md >new-body.md

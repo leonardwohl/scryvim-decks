@@ -58,6 +58,20 @@ $S
 NEW
 $E"
 
+# The workflow measures the author's text by swapping in an empty section.
+printf 'Top.\n\n%s\nA LONG OLD LIST\n%s\n' "$S" "$E" >"$tmp/body"
+actual=$("$UPDATE" "$tmp/body" /dev/null)
+if [[ "$actual" == "Top.
+
+$S
+$E" ]]; then
+  echo "ok   empty section leaves only the author's text and markers"
+else
+  echo "FAIL empty section leaves only the author's text and markers"
+  printf '%s\n' "$actual" | sed 's/^/     /'
+  fails=$((fails + 1))
+fi
+
 if ((fails)); then
   echo "$fails failed"
   exit 1
