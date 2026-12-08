@@ -1,6 +1,17 @@
 // Commander
 1 Clement, the Worrywort
+// (t:creature)
+// (t:artifact)
+// (t:enchantment)
+// (t:instant)
+// (t:sorcery)
+// (t:kindred or t:planeswalker)
+// (t:land)
+// (otag:self-mill)
 
+1 Warp Speed
+1 Seven of Nine, Unassimilated
+1 Arbor Elf
 1 Aether Channeler
 1 Eternal Witness
 1 Oko, Thief of Crowns
@@ -16,16 +27,12 @@
 1 Clifftop Lookout
 1 Nulldrifter
 1 Expedition Map
-1 Timeless Witness
-1 Spelunking
-1 Wilderness Reclamation
 1 Dryad of the Ilysian Grove
 1 Aftermath Analyst
 1 Evacuation
 1 Demolisher Spawn
 1 Lignify
 1 Fierce Empath
-1 Man-o'-War
 1 Rampant Frogantua
 1 Frantic Search
 1 Muddle the Mixture
@@ -33,7 +40,6 @@
 1 Shigeki, Jukai Visionary
 1 Gerrard's Hourglass Pendant
 1 Nature's Lore
-1 Sakura-Tribe Elder
 1 Sol Ring
 1 Satyr Wayfinder
 1 Malevolent Rumble
@@ -41,12 +47,10 @@
 1 Trinket Mage
 1 Sylvan Scrying
 1 Traverse the Ulvenwald
-1 Primal Command
 1 Song of the Dryads
 1 Delighted Halfling
 1 Spore Frog
 1 Pond Prophet
-1 Pollywog Prodigy
 1 Mutable Explorer
 1 Spellseeker
 1 Kogla, the Titan Ape
@@ -60,16 +64,21 @@
 1 Formless Genesis
 1 Six
 1 Haywire Mite
-1 Fauna Shaman
 1 Analyze the Pollen
+1 Chomping Changeling
+1 Amphibian Downpour
+1 Matterbending Mage
+1 Formidable Speaker
+1 Step Through
+1 Virtue of Knowledge // Vantress Visions
+
+// (t:land)
 1 Command Tower
 1 Island
 1 Tanglepool Bridge
-1 Cephalid Coliseum
 1 Flooded Grove
 1 Demolition Field
 1 Hedge Maze
-1 Sunken Citadel
 1 Alchemist's Refuge
 1 Breeding Pool
 1 Fabled Passage
@@ -98,5 +107,6 @@
 1 Windswept Heath
 1 Wooded Foothills
 1 Forest
-1 Tangled Islet
 1 Valgavoth's Lair
+1 Turbulent Wilderness
+1 Rain-Slicked Copse

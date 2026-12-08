@@ -1,0 +1,422 @@
+// count cards
+// ninjas? (id:bu (t:ninja or o:ninja or ( mv<3 (o:flying or o:blocked or o:deathtouch or (t:creature o:enters)))))
+// pirates/affinity (id:ru (t:pirate or o:pirate or otag:artifact-count-matters or otag:synergy-artifact or (o:sacrifice o:artifact) or o:treasure))
+// sac/artifacts (id:br (o:sacrifice or o:treasure or o:create))
+// battles/delirium? (id:rg (t:battle or o:battle or o:graveyard or o:delirium or otag:castable-from-graveyard or o:unearth)) 
+// manifest dread (id:gu (o:"face up" or o:manifest or o:delirium or o:graveyard or o:morph)) 
+// myriad/mobilize (id:rw (o:myriad or o:mobilize or (o:create o:creature) or (o:damage o:player o:when))) 
+// lifegain (id:wb (o:life)) 
+// lifegain payoffs (id:wb ((otag:lifegain-matters) or o:pay))
+// delirium (id:bg (o:delirium or o:graveyard or o:mill)) 
+// cats/tokens (id:wg (t:cat or (o:creature o:you o:control)))
+// flicker (id:wu (o:enters or otag:flicker))
+//
+// delirium instants ((c=g or c=b or c=r) t:instant)
+// delirium sorcereries ((c=g or c=b or c=r) t:sorcery)
+// delirium enchantment ((c=g or c=b or c=r) t:enchantment)
+// delirium artifact ((c=g or c=b or c=r) t:artifact)
+// delirium extras ((c=g or c=b or c=r) (t:battle or t:kindred))
+
+// azorius flicker (id=wu)
+1 Abuelo, Ancestral Echo
+1 Soulherder
+1 Brago, King Eternal
+1 Niko, Light of Hope
+1 Oji, the Exquisite Blade
+1 Yorion, Sky Nomad
+1 Hallowed Fountain
+1 Razortide Bridge
+
+// dimir ninjas (id=ub)
+1 Baleful Strix
+1 Satoru, the Infiltrator
+1 Silver-Fur Master
+1 Araumi of the Dead Tide
+1 Yuriko, the Tiger's Shadow
+1 Ingenious Infiltrator
+1 Jon Irenicus, Shattered One
+1 Rilsa Rael, Kingpin
+1 Gyruda, Doom of Depths
+1 Mistvault Bridge
+1 Watery Grave
+
+// rakdos sac (id=br)
+1 Juri, Master of the Revue
+1 Oni-Cult Anvil
+1 Ayara, Widow of the Realm
+1 Mahadi, Emporium Master
+1 Mayhem Devil
+1 Obosh, the Preypiercer
+1 Blood Crypt
+1 Bloodsoaked Insight // Sanguine Morass
+1 Drossforge Bridge
+
+// gruul delirium (id=rg)
+1 Beastie Beatdown
+1 Invasion of Ergamon
+1 Wildfire Wickerfolk
+1 Peer Past the Veil
+1 Xenagos, God of Revels
+1 Pyrewood Gearhulk
+1 Kessig Wolf Run
+1 Slagwoods Bridge
+1 Stomping Ground
+1 Stump Stomp // Burnwillow Clearing
+1 Jegantha, the Wellspring
+
+// selesnya cats (id=gw)
+1 Solarium Sentry
+1 Kaheera, the Orphanguard
+1 Kutzil, Malamet Exemplar
+1 Mirri, Weatherlight Duelist
+1 Pride Sovereign
+1 Sovereign Okinec Ahau
+1 Arahbo, Roar of the World
+1 Strength of the Harvest // Haven of the Harvest
+1 Temple Garden
+1 Thornglint Bridge
+1 Rin and Seri, Inseparable
+
+// orzhov lifegain (id=wb)
+1 Karlov of the Ghost Council
+1 Tithe Drinker
+1 Lurrus of the Dream-Den
+1 Tymna the Weaver
+1 Knights of the Black Rose
+1 Syndicate Heavy
+1 Glasswing Grace // Age-Graced Chapel
+1 Godless Shrine
+1 Goldmire Bridge
+1 Vault of the Archangel
+
+// golgari graveyard (id=bg)
+1 Grim Flayer
+1 Skull Prophet
+1 Gloomshrieker
+1 Nyx Weaver
+1 The Swarmweaver
+1 Rendmaw, Creaking Nest
+1 Hogaak, Arisen Necropolis
+1 Darkmoss Bridge
+1 Overgrown Tomb
+1 Revitalizing Repast // Old-Growth Grove
+
+// simic manifest (id=gu)
+1 Growing Dread
+1 Oblivious Bookworm
+1 Secret Plans
+1 Unnatural Summons
+1 Uro, Titan of Nature's Wrath
+1 Zimone, Mystery Unraveler
+1 Alchemist's Refuge
+1 Breeding Pool
+1 Tanglepool Bridge
+
+// izzet pirate affinity (id=ur)
+1 Bjorna, Nightfall Alchemist
+1 Captain Storm, Cosmium Raider
+1 Invasion of Kaladesh
+1 Malcolm, the Eyes
+1 Rush of Inspiration // Crackling Falls
+1 Silverbluff Bridge
+1 Steam Vents
+1 Storm the Vault // Vault of Catlacan
+
+// boros myriad (id=rw)
+1 Arabella, Abandoned Doll
+1 Forth Eorlingas!
+1 Windcrag Siege
+1 Nelly Borca, Impulsive Accuser
+1 Neyali, Suns' Vanguard
+1 Adriana, Captain of the Guard
+1 Duke Ulder Ravengard
+1 Legion Leadership // Legion Stronghold
+1 Rustvale Bridge
+1 Sacred Foundry
+
+// (c:w)
+// (otag:removal-creature c:w)
+// white (id=w)
+1 Ephemerate
+1 Ocelot Pride
+1 Sacred Cat
+1 Unwanted Remake
+1 Ainok Strike Leader
+1 Ajani's Pridemate
+1 Charming Prince
+1 Helpful Hunter
+1 Lion Sash
+1 Phelia, Exuberant Shepherd
+1 Spirited Companion
+1 Voice of Victory
+1 Whitemane Lion
+1 Adeline, Resplendent Cathar
+1 Arahbo, the First Fang
+1 Brimaz, King of Oreskos
+1 Cat Collector
+1 Crib Swap
+1 Emeritus of Truce
+1 Ethrimik, Imagined Fiend
+1 Haliya, Guided by Light
+1 Hammers of Moradin
+1 Inspiring Overseer
+1 King of the Pride
+1 Kutzil's Flanker
+1 Prava of the Steel Legion
+1 Prideful Parent
+1 Touch the Spirit Realm
+1 White Plume Adventurer
+1 Battle Angels of Tyr
+1 Felidar Guardian
+1 Felidar Retreat
+1 Felidar Savior
+1 Flickering Hound
+1 Hero of bladehold
+1 Leonin Warleader
+1 Morningtide's Light
+1 Palace Jailer
+1 Palace Sentinels
+1 Unsettling Twins
+1 Angel of Invention
+1 Goliath Paladin
+1 Regal Caracal
+1 Dack Fayden, Helping Hand
+1 Archon of Coronation
+1 Ancient Den
+1 Razorgrass Ambush // Razorgrass Field
+1 Witch Enchanter // Witch-Blessed Meadow
+
+// (c:u)
+// (otag:removal c:u)
+// blue (id=u)
+1 Brainstorm
+1 Arcane Denial
+1 Sink into Stupor // Soporific Springs
+1 Gudul Lurker
+1 Spectral Sailor
+1 Thousand-Faced Shadow
+1 Unable to Scream
+1 Daring Saboteur
+1 Jeering Homunculus
+1 Moon-Circuit Hacker
+1 Oaken Siren
+1 Reality Shift
+1 Siren's Ruse
+1 Stay Hidden, Stay Silent
+1 Abhorrent Oculus
+1 Corsair Captain
+1 Cryptic Coat
+1 Cursed Windbreaker
+1 Fall from Favor
+1 Glitch Interpreter
+1 Malcolm, Keen-Eyed Navigator
+1 Mist-Syndicate Naga
+1 Prosperous Thief
+1 Glasspool Mimic // Glasspool Shore
+1 Cloud of Faeries
+1 Sailor of Means
+1 Slippery Scoundrel
+1 Aarakocra Sneak
+1 Amphin Mutineer
+1 Azure Fleet Admiral
+1 Become Anonymous
+1 Bigfin Bouncer
+1 Kitesail Skirmisher
+1 Ninja of the Deep Hours
+1 Feywild Caretaker
+1 Higure, the Still Wind
+1 Keeper of Keys
+1 They Came from the Pipes
+1 Thoughtcast
+1 Underwater Tunnel // Slimy Aquarium
+1 Kappa Cannoneer
+1 Shimmer Dragon
+1 Tomb of Horrors Adventurer
+1 Thought Monitor
+1 Seat of the Synod
+
+// (c:b)
+// (otag:removal-creature c:b)
+// black (id=b)
+1 Ashnod, Flesh Mechanist
+1 Changeling Outcast
+1 Faerie Dreamthief
+1 Lich's Relic
+1 Snarling Gorehound
+1 Stitcher's Supplier
+1 Tragic Slip
+1 Bitterblossom
+1 Chronomancer
+1 Deadly Dispute
+1 Eviscerator's Insight
+1 Fanatical Offering
+1 Innocuous Rat
+1 Marionette Apprentice
+1 Nameless Inversion
+1 Nezumi Prowler
+1 Ripples of Undeath
+1 Scheming Silvertongue // Sign in Blood
+1 Basilica Screecher
+1 Super Shredder
+1 Triarch Praetorian
+1 Umbral Collar Zealot
+1 Virus Beetle
+1 Avenger of the Fallen
+1 Barrowgoyf
+1 Bastion of Remembrance
+1 Eyeblight's Ending
+1 Grave Researcher // Reanimate
+1 Nashi, Moon Sage's Scion
+1 Ninja's Blades
+1 Ophiomancer
+1 Grim Hireling
+1 Invasion of Innistrad // Deluge of the Dead
+1 Passageway Seer
+1 Ravenloft Adventurer
+1 Refurbished Familiar
+1 Ruthless Technomancer
+1 Thorn of the Black Rose
+1 Venerated Stormsinger
+1 Vicious Battlerager
+1 Overlord of the Balemurk
+1 Underdark Explorer
+1 Orochi Soul-Reaver
+1 Midgar, City of Mako
+1 Vault of Whispers
+
+// (c:r)
+// (otag:removal-creature c:r)
+// red (id=r)
+1 Dragon's Rage Channeler
+1 Faithless Looting
+1 Fanatical Firebrand
+1 Galvanic Blast
+1 Impulsive Pilferer
+1 Ragavan, Nimble Pilferer
+1 Reckless Lackey
+1 Turn Inside Out
+1 Unholy Heat
+1 Violent Urge
+1 Demand Answers
+1 Fear of Missing Out
+1 Underworld Breach
+1 Hot Pursuit
+1 Genasi Enforcers
+1 Impact Tremors
+1 Invasion of Tarkir
+1 Kari Zev, Skyship Raider
+1 Molten Gatekeeper
+1 Breeches, Eager Pillager
+1 Breya's Apprentice
+1 Broadside Bombardiers
+1 Captain Lannery Storm
+1 Crime Novelist
+1 Detective's Phoenix
+1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki
+1 Plundering Pirate
+1 Professional Face-Breaker
+1 Squee, Dubious Monarch
+1 The Rollercrusher Ride
+1 Vaan, Street Thief
+1 Weftstalker Ardent
+1 Wheel of Fortune
+1 Bloodboil Sorcerer
+1 Caves of Chaos Adventurer
+1 Crimson Fleet Commodore
+1 Emberwilde Captain
+1 Fathom Fleet Swordjack
+1 Gemcutter Buccaneer
+1 Outpost Siege
+1 Stirring Bard
+1 Coercive Recruiter
+1 Port Razer
+1 Firbolg Flutist
+1 Depthshaker Titan
+1 Magmatic Sinkhole
+1 Dowsing Device // Geode Grotto
+1 Great Furnace
+
+// (c:g)
+// (otag:removal c:g)
+// green (id=g)
+1 Fang of Shigeki
+1 Gnarlwood Dryad
+1 Patchwork Beastie
+1 Rancor
+1 Den Protector
+1 Harrowing Swarm
+1 Hungry Lynx
+1 Invasion of Ikoria
+1 Invasion of Ixalan
+1 Lignify
+1 Malevolent Rumble
+1 Masked Vandal
+1 Nervous Gardener
+1 Printlifter Ooze
+1 Scythecat Cub
+1 Shigeki, Jukai Visionary
+1 Chomping Changeling
+1 Courser of Kruphix
+1 Deathmist Raptor
+1 Eternal Witness
+1 Feline Sovereign
+1 Formless Genesis
+1 Hauntwoods Shrieker
+1 Omnivorous Flytrap
+1 Rampant Frogantua
+1 Six
+1 Song of the Dryads
+1 Tarmogoyf Nest
+1 Under the Skin
+1 Esika's Chariot
+1 Hide in Plain Sight
+1 Icetill Explorer
+1 Invasion of Zendikar // Awakened Skyclave
+1 Temur Sabertooth
+1 Threats Around Every Corner
+1 Timeless Witness
+1 Undermountain Adventurer
+1 Balustrade Wurm
+1 Entourage of Trest
+1 Invasion of Shandalar // Leyline Surge
+1 Keeper of Fables
+1 Whisperwood Elemental
+1 Curator Beastie
+1 Experimental Lab // Staff Room
+1 Shifting Woodland
+1 Tree of Tales
+
+// (id=c -t:land)
+1 Gingerbrute
+1 Signal Pest
+1 Skullclamp
+1 Tarrian's Soulcleaver
+1 Universal Automaton
+1 Arcbound Ravager
+1 Bloodthirsty Blade
+1 Metallic Mimic
+1 Mortarpod
+1 Blasting Station
+1 Etched Champion
+1 Nettlecyst
+1 Trailblazer's Torch
+1 Dissection Tools
+1 Ginger, Queen of Sweets
+1 Sojourner's Companion
+
+// (t=land)
+1 Boggart Trawler // Boggart Bog
+1 Bridgeworks Battle // Tanglespan Bridgeworks
+1 Buried Ruin
+1 Disciple of Freyalise // Garden of Freyalise
+1 Fell the Profane // Fell Mire
+1 Fountainport
+1 Hydroelectric Specimen // Hydroelectric Laboratory
+1 Phyrexian Tower
+1 Pinnacle Monk // Mystic Peak
+1 Rogue's Passage
+1 Secluded Starforge
+1 Strip Mine
+1 Sundering Eruption // Volcanic Fissure
+1 Throne of the High City
+1 Urza's Saga

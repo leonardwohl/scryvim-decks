@@ -1,0 +1,56 @@
+name: Cards to buy
+
+# On every push to a PR into master, keep a "Cards to buy" section at the end
+# of the PR description: the cards each deck gained and lost (see
+# ./buylist.sh). The rest of the description is left alone. Run it by hand to
+# fill in an existing PR.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [master]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: PR number
+        required: true
+
+permissions:
+  contents: read
+  pull-requests: write
+
+# A newer push replaces a run still working on an older one.
+concurrency:
+  group: buylist-${{ github.event.pull_request.number || inputs.pr }}
+  cancel-in-progress: true
+
+jobs:
+  describe:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number || inputs.pr }}
+    steps:
+      # The PR's own commit, so the scripts come from the branch being described.
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/pull/${{ env.PR }}/head
+          fetch-depth: 0
+
+      - name: Find the PR's commits
+        run: |
+          read -r base head < <(gh pr view "$PR" --json baseRefOid,headRefOid --jq '"\(.baseRefOid) \(.headRefOid)"')
+          # Where the branch left master, as ./buylist.sh uses locally.
+          echo "FROM=$(git merge-base "$base" "$head")" >>"$GITHUB_ENV"
+          echo "TO=$head" >>"$GITHUB_ENV"
+
+      - name: Update the description
+        run: |
+          gh pr view "$PR" --json body --jq '.body // ""' >body.md
+          # GitHub caps a description at 65536 characters; the author's text comes
+          # first. Measure it without the old list, which is about to be replaced.
+          export BUYLIST_LIMIT=$((60000 - $(.github/scripts/update-body body.md /dev/null | wc -c)))
+          ((BUYLIST_LIMIT > 1000)) || BUYLIST_LIMIT=1000
+          .github/scripts/buylist-section "$FROM" "$TO" >section.md
+          .github/scripts/update-body body.md section.md >new-body.md
+          cat section.md
+          gh pr edit "$PR" --body-file new-body.md
