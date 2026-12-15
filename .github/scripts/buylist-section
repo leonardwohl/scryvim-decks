@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# Print the "Cards to buy" section for a PR description, for the deck changes
+# between two commits: the changes per deck, then a plain list of just the
+# cards to buy, in the same order.
+#   .github/scripts/buylist-section <from> <to>
+# BUYLIST_LIMIT caps the section's lists in characters (default 60000).
+set -euo pipefail
+
+from=$1
+to=$2
+LIMIT=${BUYLIST_LIMIT:-60000}
+
+list=$("$(dirname "$0")/../../buylist.sh" "$from" "$to")
+# "  + 2 Forest" -> "2 Forest"
+plain=$(printf '%s\n' "$list" | sed -n 's/^  + //p')
+
+# Print $1 whole, or as many whole lines as fit in $2 characters.
+fit() {
+  if ((${#1} <= $2)); then
+    printf '%s\n' "$1"
+  else
+    printf '%s\n' "$1" | awk -v max="$2" '{ n += length($0) + 1; if (n > max) exit; print }'
+  fi
+}
+
+# The plain list is the one to copy, so it gets room first.
+plain_room=$LIMIT
+list_room=$((LIMIT - ${#plain}))
+((list_room > 0)) || list_room=0
+truncated=$(((${#plain} > plain_room) || (${#list} > list_room)))
+
+echo "### Cards to buy"
+echo
+echo "Per deck: \`+\` to buy, \`-\` freed up. Updated on every push (\`${to:0:7}\`); edits inside this section are overwritten."
+echo
+echo '```'
+fit "$list" "$list_room"
+echo '```'
+if [[ -n $plain ]]; then
+  echo
+  echo "#### Plain list"
+  echo
+  echo '```'
+  fit "$plain" "$plain_room"
+  echo '```'
+fi
+if ((truncated)); then
+  echo
+  echo "_Lists truncated: too long for the description. Run \`./buylist.sh $from $to\` for all of it._"
+fi
